@@ -25,6 +25,10 @@ Contrairement à un éditeur classique, Vim fonctionne par **modes** :
 | **6** | `f<char>` | Sauter directement sur le caractère `<char>` dans la ligne (`;` pour le suivant) |
 | **7** | `gg` / `G` | Aller tout en haut / tout en bas du fichier (`42G` pour aller à la ligne 42) |
 | **8** | `%` | Sauter à la parenthèse, l'accolade ou le crochet fermant/ouvrant associé `()[]{}` |
+| **9** | `Ctrl + d` / `Ctrl + u` | Descendre / remonter d'un demi-écran |
+| **10** | `Ctrl + f` / `Ctrl + b` | Descendre / remonter d'un écran complet |
+| **11** | `H` / `M` / `L` | Placer le curseur en haut / au milieu / en bas de l'écran |
+| **12** | `zz` | Centrer la ligne du curseur verticalement dans l'écran |
 
 ## 3. Édition & Manipulation (6)
 | # | Commande | Action |
