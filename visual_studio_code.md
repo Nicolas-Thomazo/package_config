@@ -21,7 +21,7 @@ At the root of your project, add a folder name .vscode if it doesn't exist and t
     "terminal.integrated.rightClickBehavior": "paste",
     "terminal.integrated.copyOnSelection": true,
     "terminal.integrated.commandsToSkipShell": [
-        "-workbench.action.quickOpen",
+        //"-workbench.action.quickOpen",
         "workbench.action.toggleSidebarVisibility"
     ],
     "terminal.integrated.defaultProfile.linux": "zsh",
@@ -55,14 +55,24 @@ At the root of your project, add a folder name .vscode if it doesn't exist and t
     ],
     "python.testing.unittestEnabled": false,
     "python.testing.pytestEnabled": true,
-    "esbonio.sphinx.confDir": "",
-    // Extension Vim : laisser VS Code gérer Ctrl+P (Quick Open), Ctrl+W (fermer l'onglet) et Ctrl+B (barre latérale)
+    // Extension Vim : laisser VS Code gérer Ctrl+A (tout sélectionner), Ctrl+P (Quick Open), Ctrl+W (fermer l'onglet) et Ctrl+B (barre latérale)
     "vim.handleKeys": {
+        "<C-a>": false,
         "<C-p>": false,
         "<C-w>": false,
         "<C-b>": false,
+        "<C-f>": false,
+        "<C-k>": false,
+        "<C-c>": false,
+        "<C-x>": false,
+        "<C-v>": false
     },
-    "vim.useSystemClipboard": true
+    "vim.useSystemClipboard": true,
+    "vim.overrideCopy": false,
+    "workbench.colorTheme": "Deep Dark",
+    "jupyter.askForKernelRestart": false,
+    // Ne pas copier quand on sélectionne dans vscode
+    "editor.selectionClipboard": false
 }
 ```
 
