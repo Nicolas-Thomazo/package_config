@@ -93,6 +93,36 @@ You can also add a keybindings.json file at the root folder. This will enable th
     },
 ]
 ```
+On linux pc use theses settings:
+
+```json
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+t",
+        "command": "workbench.action.terminal.new",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "escape",
+        "command": "-interactive.input.clear"
+    },
+    {
+        "key": "escape",
+        "command": "extension.vim_escape",
+        "when": "editorTextFocus && vim.active && !inDebugRepl"
+    },
+    {
+        "key": "shift+tab",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u001b[Z"
+        },
+        "when": "terminalFocus"
+    }
+]
+```
+
   
   
 ## SSH connection
