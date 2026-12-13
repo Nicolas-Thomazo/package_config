@@ -72,7 +72,12 @@ At the root of your project, add a folder name .vscode if it doesn't exist and t
     "workbench.colorTheme": "Deep Dark",
     "jupyter.askForKernelRestart": false,
     // Ne pas copier quand on sélectionne dans vscode
-    "editor.selectionClipboard": false
+    "editor.selectionClipboard": false,
+    "editor.rulers": [
+                80,
+                90,
+                120
+    ],
 }
 ```
 
